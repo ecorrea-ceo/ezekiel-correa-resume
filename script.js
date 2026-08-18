@@ -30,14 +30,14 @@
     modeBtn.addEventListener('click', () => {
       document.body.classList.toggle('light');
       const isLight = document.body.classList.contains('light');
-      modeBtn.textContent = isLight ? '🌞' : '🌙';
+      modeBtn.textContent = isLight ? 'Dark' : 'Light';
       localStorage.setItem('resume-theme', isLight ? 'light' : 'dark');
     });
 
     // Restore saved theme
     if (localStorage.getItem('resume-theme') === 'light') {
       document.body.classList.add('light');
-      modeBtn.textContent = '🌞';
+      modeBtn.textContent = 'Dark';
     }
   }
 

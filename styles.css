@@ -37,8 +37,8 @@ a:hover{text-decoration:underline}
   background:var(--accent);border-radius:2px;
 }
 .mode-btn{
-  background:var(--accent-2);border:none;color:#fff;width:40px;height:40px;
-  border-radius:50%;font-size:1.1rem;display:flex;align-items:center;justify-content:center;
+  background:var(--accent-2);border:none;color:#fff;height:36px;padding:0 16px;
+  border-radius:999px;font-size:.9rem;font-weight:700;display:flex;align-items:center;justify-content:center;
   cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.3);transition:transform .2s ease;
 }
 .mode-btn:hover{transform:scale(1.08)}
@@ -100,16 +100,6 @@ hr{border:none;border-top:1px solid var(--rule);margin:24px 0}
 
 .section-title{margin-top:28px}
 .section-title:first-child{margin-top:0}
-
-.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-  gap:24px;margin-top:20px;}
-.project{background:rgba(255,255,255,0.03);border:1px solid var(--rule);
-  border-radius:16px;padding:22px;transition:transform .25s ease, box-shadow .25s ease;}
-.project:hover{transform:translateY(-4px);box-shadow:0 0 25px rgba(0,191,255,0.35);}
-.project h3{margin:0 0 10px;color:var(--accent)}
-.project p{color:var(--muted);font-size:.95rem;margin-bottom:14px;}
-.project a{color:var(--accent-2);font-weight:600;}
-.project code{background:rgba(255,255,255,0.05);padding:2px 6px;border-radius:6px;color:var(--accent);font-weight:600;}
 
 /* PDF preview */
 .pdf-preview{

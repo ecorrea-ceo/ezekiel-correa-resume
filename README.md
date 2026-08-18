@@ -9,15 +9,8 @@ an IT professional specializing in **network administration**, **AI automation**
 
 ---
 
-## 💻 Featured Projects
-- **Hermes — Personal AI Ops Platform**: Multi-agent AI system running on a personal Linux workstation, with Discord and Telegram messaging, persistent Obsidian memory, modular skills, scheduled agents, and LLM API integrations.
-- **Security+ Flashcards Dashboard**: Interactive study dashboard with flashcard flipping, review tracking, and chapter-based filtering.
-- **Reports Dashboard**: Centralized reporting dashboard for operational visibility, quick filtering, and export-friendly views.
-
----
-
 ## 💻 Features
-- **Multi-tab navigation** (Home · Experience · Education · Tech & Skills · Projects)
+- **Multi-tab navigation** (Home · Experience · Education · Tech & Skills)
 - **Neon hexagonal photo frame** with pulsing glow
 - **Responsive design** for desktop and mobile
 - **Dark / Light mode** with local preference storage
