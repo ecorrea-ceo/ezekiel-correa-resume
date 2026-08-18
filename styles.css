@@ -59,6 +59,7 @@ a:hover{text-decoration:underline}
 .hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:40px}
 .hero-text{flex:1 1 350px}
 .hero h1{font-size:clamp(2rem,4vw,2.6rem);margin:0 0 6px;color:#fff;letter-spacing:-.02em}
+body.light .hero h1{color:var(--ink)}
 .hero h2{font-size:1.25rem;font-weight:600;color:var(--accent);margin:0 0 4px}
 .hero p{color:var(--muted);max-width:640px;line-height:1.75}
 
