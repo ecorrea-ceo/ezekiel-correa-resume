@@ -10,7 +10,7 @@ an IT professional specializing in **network administration**, **AI automation**
 ---
 
 ## 💻 Features
-- **Multi-tab navigation** (Home · Experience · Education · Tech & Skills)
+- **Multi-tab navigation** (Home · Experience · Projects · Education · Tech & Skills)
 - **Neon hexagonal photo frame** with pulsing glow
 - **Responsive design** for desktop and mobile
 - **Dark / Light mode** with local preference storage

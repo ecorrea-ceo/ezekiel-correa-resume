@@ -40,6 +40,7 @@
   <div class="nav-links" id="desktopNav">
     <a href="#" data-tab="summary" class="active">Home</a>
     <a href="#" data-tab="experience">Experience</a>
+    <a href="#" data-tab="projects">Projects</a>
     <a href="#" data-tab="education">Education</a>
     <a href="#" data-tab="skills">Tech & Skills</a>
     <button class="mode-btn" id="modeToggle">Light</button>
@@ -148,6 +149,48 @@
       <li>Managed workflows processing 100+ devices per day while maintaining quality standards.</li>
       <li>Trained team members and used Linux testing scripts to automate hardware validation.</li>
     </ul>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="tab-content" id="projects">
+    <h2 class="section-title">Projects</h2>
+    <p class="muted">Selected automation and AI-engineering work built to solve real operational problems.</p>
+
+    <div class="edu-card">
+      <h3>AI-Powered Jira &amp; Google Workspace Assistant</h3>
+      <p class="muted">Personal project &middot; Python, MCP (Model Context Protocol), Jira REST API, Google Workspace API</p>
+      <ul>
+        <li>Built a persistent-memory AI assistant that integrates Jira Service Management and Google Workspace through MCP, enabling natural-language ticket triage, templated customer messaging, and cross-session context that survives between conversations instead of resetting every time.</li>
+        <li>Designed reusable automation "skills" for recurring support workflows, including scoped bulk customer-communication runs driven by JQL queries rather than fragile saved-filter references.</li>
+        <li>Built in safety-first conventions by default: confirm-before-bulk-write gates, narrowly scoped queries, and a self-maintaining knowledge base that folds new lessons back into the relevant automation after every session.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="badge">Python</span>
+        <span class="badge">MCP</span>
+        <span class="badge">Jira REST API</span>
+        <span class="badge">Google Workspace API</span>
+        <span class="badge">Agent Design</span>
+      </div>
+    </div>
+
+    <div class="edu-card">
+      <h3>ITAM Hardware Fulfillment Automation Suite</h3>
+      <p class="muted">Workplace project &middot; Google Apps Script, Jira REST API, JavaScript</p>
+      <ul>
+        <li>Designed and built a six-module automation suite layered onto a weekly hardware-fulfillment tracking spreadsheet and a Jira Service Management queue, replacing what had been a fully manual, multi-hour weekly process.</li>
+        <li>Automated shipping-label generation &mdash; parsing ticket data to determine package weight, quantity, service level, and signature requirements, and generating paired return-label entries automatically.</li>
+        <li>Automated downstream reporting, rolling completed shipments into daily and weekly consumption metrics without manual reconciliation, giving leadership same-day visibility into throughput.</li>
+        <li>Automated end-to-end ticket resolution: writing shipment data back into Jira, auto-correcting missing required fields, posting customer-facing shipment confirmations, and transitioning tickets through their workflow &mdash; plus bulk delivery-status updates driven by JQL.</li>
+        <li>Hardened the suite against real production failures: replaced brittle hardcoded-row logic with dynamic text search after spreadsheet layout drift silently broke automations, migrated an integration off a deprecated Atlassian search endpoint ahead of its removal, and caught additional script defects through disciplined pre-deploy validation.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="badge">Google Apps Script</span>
+        <span class="badge">Jira REST API</span>
+        <span class="badge">JavaScript</span>
+        <span class="badge">Process Automation</span>
+        <span class="badge">Reporting</span>
+      </div>
+    </div>
   </div>
 
   <!-- EDUCATION -->
